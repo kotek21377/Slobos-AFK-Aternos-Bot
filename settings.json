@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "zombie-fSZX.aternos.me:32462",
+    "port": 32462,
     "version": "",
     "try-creative": false
   },
